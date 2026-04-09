@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Painel de Missões</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="crest"></div>
+  <h1>Painel de Missões</h1>
+  <p class="subtitle">Registre suas conquistas, herói</p>
+  <div class="divider"><span></span></div>
+</header>
+
+<div class="container">
+
+  <!-- ADD PANEL -->
+  <div class="add-panel">
+    <h2>Nova Missão</h2>
+    <div class="input-row">
+      <input
+        type="text"
+        id="inputMissao"
+        placeholder="Descreva a missão do herói..."
+        maxlength="80"
+      />
+      <select id="selectDif">
+        <option value="facil">🟢 Fácil</option>
+        <option value="medio" selected>🟡 Médio</option>
+        <option value="dificil">🔴 Difícil</option>
+        <option value="epico">🔵 Épico</option>
+      </select>
+      <button class="btn btn-add" onclick="adicionarMissao()">+ Aceitar</button>
+    </div>
+    <div id="erro"></div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat-badge">Total: <span id="statTotal">0</span></div>
+    <div class="stat-badge">Concluídas: <span id="statConcluidas">0</span></div>
+    <div class="stat-badge">Pendentes: <span id="statPendentes">0</span></div>
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Missão</th>
+          <th>Dificuldade</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody id="corpoTabela"></tbody>
+    </table>
+  </div>
+
+</div>
+  <script src="./js/script.js"></script>
+</body>
+</html>
